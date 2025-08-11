@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdbool.h>
 typedef struct ht ht;
 
 //create hash table
@@ -19,7 +20,7 @@ typedef struct {
   const char* key;
   void* value;
 
-  ht* table;
+  ht* _table;
   size_t _index;
   
 } hti;
